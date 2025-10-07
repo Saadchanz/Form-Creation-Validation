@@ -37,15 +37,13 @@ document.addEventListener("DOMContentLoaded", function () {
 
         if (isValid) {
             feedbackDiv.textContent = "Registration successful!";
-            feedbackDiv.style.color = "#28a745";
-            feedbackDiv.style.backgroundColor = "#d4edda";
-
-            // Optional: clear form fields
-            form.reset();
+            feedbackDiv.style.color = "#28a745"; // ✅ Success color
+            feedbackDiv.style.backgroundColor = "#d4edda"; // optional for better UI
+            form.reset(); // optional: clear inputs
         } else {
             feedbackDiv.innerHTML = messages.join("<br>");
-            feedbackDiv.style.color = "#d8000c";
-            feedbackDiv.style.backgroundColor = "#ffbaba";
+            feedbackDiv.style.color = "#dc3545"; // ✅ Required error color
+            feedbackDiv.style.backgroundColor = "#ffbaba"; // optional for better contrast
         }
     });
 });
